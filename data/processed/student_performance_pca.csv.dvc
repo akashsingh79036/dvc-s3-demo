@@ -1,5 +1,5 @@
 outs:
-- md5: 836e5a7a2dfa01db026c7670235f0568
-  size: 6195
+- md5: 9694c40564f7eef7d7c1dd66a9d8a061
+  size: 4242
   hash: md5
   path: student_performance_pca.csv
